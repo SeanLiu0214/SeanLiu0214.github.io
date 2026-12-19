@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Sitemap: https://seanliu0214.github.io/WHOSE-BAG-FRONTEND/sitemap.xml
+Sitemap: https://seanliu0214.github.io/WHOSE-BAG-REPORT/sitemap.xml
+Sitemap: https://seanliu0214.github.io/WHOSE-BAG-REPORT-SHOWCASE/sitemap.xml
